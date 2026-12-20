@@ -30,11 +30,11 @@ from telegram.request import HTTPXRequest
 # ==========================================
 # تنظیمات مستقیم ربات (بدون نیاز به .env)
 # ==========================================
-TELEGRAM_BOT_TOKEN = "9262980507:AAGHcPJnskkWcFO2y1GvrqhGMeSyGOCdPjs"
-GEMINI_API_KEY = "AQ.Ab8RN6Lk_22GZh9ARzmuDa6bKDU1BsHoL372wNANCVUHfJLoJQ"
-BOT_USERNAME = "ShervinAITechYalda_bot"
+TELEGRAM_BOT_TOKEN = "TOKEN"
+GEMINI_API_KEY = "KEY"
+BOT_USERNAME = "BOT_USERNAME"
 ADMIN_IDS = {123456789}
-HF_TOKEN = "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"
+HF_TOKEN = "TOKEN"
 HF_IMAGE_MODEL = "stabilityai/sdxl-turbo"
 
 BASE_DIR = Path(__file__).resolve().parent
